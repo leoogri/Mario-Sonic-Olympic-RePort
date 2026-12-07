@@ -509,4 +509,4 @@ The project aims to provide graphics options, regional languages, native voice a
 
 Mario & Sonic Olympic Re:Port! 🏅
 
-Independent fan project. Not official.
+Independent fan project. Not official. It is not available yet
