@@ -509,4 +509,4 @@ The project aims to provide graphics options, regional languages, native voice a
 
 Mario & Sonic Olympic Re:Port! 🏅
 
-Independent fan project. Not official. It is not available yet
+Independent fan project. Not official. It is not available yet And next, I'm going to give you all a surprise that will arrive soon the Olympics Tokyo 2020 This is going to happen in the future
